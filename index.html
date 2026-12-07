@@ -277,6 +277,11 @@
   @keyframes tpulse{from{transform:scale(.6);opacity:1;}to{transform:scale(1.5);opacity:0;}}
   @media (prefers-reduced-motion: reduce){ #tourPtr::after{animation:none;} #tourSpot,#tourTip,#tourPtr,#methPane,#methBack{transition:none;} }
   /* the web */
+  .webintro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 14px;}
+  .webintro div{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--strong);border-radius:3px;padding:10px 12px;font-size:12.5px;line-height:1.5;color:var(--text);}
+  .webintro b{display:block;font-family:var(--mono);font-size:10px;font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px;}
+  @media (max-width:980px){ .webintro{grid-template-columns:1fr;} }
+
   .webgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;align-items:start;}
   .webbox{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:10px;}
   #websvg{width:100%;height:auto;display:block;}
@@ -314,7 +319,7 @@
     <div>
       <div class="kicker">Regulatory interconnection map · 8 jurisdictions</div>
       <h1>The European Reporting Lattice</h1>
-      <div class="sub">How each ESRS module bonds to national, regional and voluntary requirements in Germany, Austria, Switzerland, France, Spain, Italy, Poland and the Netherlands. Pick a country, add a second to compare, and describe the reporting entity to see what applies to it.</div>
+      <div class="sub">Which sustainability reporting rules apply in Germany, Austria, Switzerland, France, Spain, Italy, Poland and the Netherlands, and how each lines up with ESRS or any other framework. Pick a country, describe the company, and choose what to compare against.</div>
       <div class="hdr-act">
         <button class="expbtn" id="methBtn" type="button" aria-haspopup="dialog">Methodology, sources and data</button>
         <button class="expbtn" id="tourBtn" type="button">Take the tour</button>
@@ -404,8 +409,13 @@
   </div>
 
   <div class="sec-head" id="web">
-    <h2>The web: how the frameworks connect to each other</h2>
-    <p>Each dot is a framework that has its own modules; a line joins two frameworks whose modules bridge to the same ESRS modules, and a heavier line means a larger topic overlap. Frameworks run clockwise by legal form, the outer arcs marking each group. Select a framework to rank every other one against it, then a second to see their modules side by side. </p><p><b>What the score does and does not say.</b> It is derived through ESRS at module level, so it measures whether two frameworks cover the same topics, not whether they ask the same questions. CBAM and SBTi score 80% because every module of both sits inside ESRS E1 (climate); one is an import declaration and the other a target-setting scheme. Read a high score as "these belong in the same conversation", and open the pair to see which modules meet. Comparing the questions and KPIs themselves needs each framework broken down to its individual requirements, which this data does not yet hold.</p>
+    <h2>The web: how the frameworks connect</h2>
+    <p>Every framework set against every other. A heavier line means the two cover more of the same topics.</p>
+  </div>
+  <div class="webintro">
+    <div><b>Reading it</b>Each dot is a framework. They run clockwise by legal form, and the outer arcs mark each group.</div>
+    <div><b>Using it</b>Click a framework to rank the others against it. Click a second to compare their modules side by side.</div>
+    <div><b>What the score means</b>Shared topics, not shared questions. CBAM and SBTi score 80% only because both sit inside climate (E1). Question-level comparison is not in the data yet.</div>
   </div>
   <div class="webctl">
     <label for="webMin">Hide links weaker than</label><input type="range" id="webMin" min="0" max="80" step="5" value="20"><span id="webMinVal">20%</span>
@@ -419,13 +429,13 @@
 
   <details class="fold" id="fold-equiv">
     <summary><h2>Equivalents across countries</h2></summary>
-    <p class="fold-lead">The same topic slots run down every country rail. This table lays all eight side by side, with the EU parent instrument first. Click an instrument to open it in the lattice; click a country name to switch to it. An empty cell means no national instrument with a company filing was mapped, not that the topic is unregulated.</p>
+    <p class="fold-lead">All eight countries side by side, topic by topic, with the EU parent instrument first. Click an instrument to open it in the lattice, or a country name to switch to it. An empty cell means no national instrument with a company filing was mapped, not that the topic is unregulated.</p>
   <div class="tbl-scroll"><table id="matrix"><thead id="mhead"></thead><tbody id="mbody"></tbody></table></div>
   </details>
 
   <details class="fold" id="fold-schema">
     <summary><h2>Underlying schema</h2></summary>
-    <p class="fold-lead">Every line in the lattice is one row here, against whichever framework is set as the axis. When the axis is not ESRS, a second column shows the ESRS module the connection travels through, and the remaining fields describe that ESRS module against the requirement.</p>
+    <p class="fold-lead">One row for every line in the lattice, for the framework currently set as the axis. On any axis other than ESRS, extra columns show the ESRS module each connection travels through.</p>
   <div class="table-controls">
     <input type="text" id="search" placeholder="Search module, requirement, authority…" aria-label="Search the schema">
     <select id="fJur" aria-label="Jurisdiction"></select>
