@@ -1,0 +1,326 @@
+﻿framework_a,framework_b,topic_overlap,a_covered_by_b,b_covered_by_a,shared_esrs_modules,basis
+ESRS,Voluntary standard (VSME),0.86,0.803,0.917,ESRS 2 E1 E2 E4 E3 E5 S1 G1 S2 S3,derived through ESRS at module level
+ESRS,EU Taxonomy obligations,0.373,0.3,0.447,ESRS 2 E1 E2 E3 E4 E5 S1 S2 G1,derived through ESRS at module level
+ESRS,SFDR obligations,0.443,0.261,0.625,ESRS 2 G1 E1 E2 E3 E4 E5 S1 S2 S3,derived through ESRS at module level
+ESRS,CBAM obligations,0.445,0.091,0.8,E1,derived through ESRS at module level
+ESRS,EUDR obligations,0.374,0.182,0.567,E4 S3 ESRS 2,derived through ESRS at module level
+ESRS,Battery Regulation obligations,0.534,0.318,0.75,E1 E5 S2 S3 G1 ESRS 2 S4,derived through ESRS at module level
+ESRS,REACH obligations,0.518,0.136,0.9,E2 S4,derived through ESRS at module level
+ESRS,PPWR obligations,0.519,0.182,0.857,E5 S4,derived through ESRS at module level
+ESRS,IEPR reporting duties,0.245,0.091,0.4,E2,derived through ESRS at module level
+ESRS,CRR Pillar 3 ESG disclosures,0.466,0.182,0.75,ESRS 2 E1,derived through ESRS at module level
+ESRS,Benchmark Regulation ESG and climate duties,0.538,0.247,0.829,ESRS 2 E1 S1 S2 S3 S4 G1,derived through ESRS at module level
+ESRS,European Climate Law provisions,0.42,0.091,0.75,E1,derived through ESRS at module level
+ESRS,CSDDD due-diligence cycle,0.443,0.348,0.537,G1 ESRS 2 S2 S3 E2 E4 S1,derived through ESRS at module level
+ESRS,EED Art. 11 obligations,0.42,0.091,0.75,E1,derived through ESRS at module level
+ESRS,EU ETS obligations,0.445,0.091,0.8,E1,derived through ESRS at module level
+ESRS,IED obligations,0.277,0.136,0.417,E2 E3,derived through ESRS at module level
+ESRS,Pay Transparency obligations,0.245,0.091,0.4,S1,derived through ESRS at module level
+ESRS,Whistleblower Directive obligations,0.491,0.182,0.8,S4 G1,derived through ESRS at module level
+ESRS,GRI Standards,0.771,0.864,0.679,ESRS 2 S1 G1 E1 S2 S3 S4 E5 E3 E2 E4,derived through ESRS at module level
+ESRS,IFRS S1 / S2 (ISSB),0.528,0.182,0.875,ESRS 2 E1,derived through ESRS at module level
+ESRS,TCFD (legacy),0.443,0.136,0.75,ESRS 2 E1,derived through ESRS at module level
+ESRS,TNFD,0.299,0.182,0.417,ESRS 2 E4 E3 E2 E5,derived through ESRS at module level
+ESRS,OECD Guidelines,0.569,0.485,0.653,ESRS 2 G1 S1 S2 S3 E1 E2 E3 E4 E5 S4,derived through ESRS at module level
+ESRS,CDP questionnaire,0.666,0.545,0.786,ESRS 2 E1 E3 E4 S2 E5 E2 G1,derived through ESRS at module level
+ESRS,SBTi Net-Zero Standard requirements,0.445,0.091,0.8,E1,derived through ESRS at module level
+Voluntary standard (VSME),EU Taxonomy obligations,0.585,0.557,0.613,ESRS 2 E1 E2 E3 E4 E5 S1 S2 G1,derived through ESRS at module level
+Voluntary standard (VSME),SFDR obligations,0.628,0.481,0.775,ESRS 2 G1 E1 E2 E3 E4 E5 S1 S2 S3,derived through ESRS at module level
+Voluntary standard (VSME),CBAM obligations,0.488,0.175,0.8,E1,derived through ESRS at module level
+Voluntary standard (VSME),EUDR obligations,0.385,0.204,0.567,E4 S3 ESRS 2,derived through ESRS at module level
+Voluntary standard (VSME),Battery Regulation obligations,0.555,0.33,0.78,E1 E5 S2 S3 G1 ESRS 2,derived through ESRS at module level
+Voluntary standard (VSME),REACH obligations,0.475,0.05,0.9,E2,derived through ESRS at module level
+Voluntary standard (VSME),PPWR obligations,0.382,0.05,0.714,E5,derived through ESRS at module level
+Voluntary standard (VSME),IEPR reporting duties,0.225,0.05,0.4,E2,derived through ESRS at module level
+Voluntary standard (VSME),CRR Pillar 3 ESG disclosures,0.642,0.45,0.833,ESRS 2 E1,derived through ESRS at module level
+Voluntary standard (VSME),Benchmark Regulation ESG and climate duties,0.691,0.496,0.886,ESRS 2 E1 S1 S2 S3 G1,derived through ESRS at module level
+Voluntary standard (VSME),European Climate Law provisions,0.463,0.175,0.75,E1,derived through ESRS at module level
+Voluntary standard (VSME),CSDDD due-diligence cycle,0.619,0.5,0.739,G1 ESRS 2 S2 S3 E2 E4 S1,derived through ESRS at module level
+Voluntary standard (VSME),EED Art. 11 obligations,0.463,0.175,0.75,E1,derived through ESRS at module level
+Voluntary standard (VSME),EU ETS obligations,0.488,0.175,0.8,E1,derived through ESRS at module level
+Voluntary standard (VSME),IED obligations,0.246,0.075,0.417,E2 E3,derived through ESRS at module level
+Voluntary standard (VSME),Pay Transparency obligations,0.321,0.242,0.4,S1,derived through ESRS at module level
+Voluntary standard (VSME),Whistleblower Directive obligations,0.325,0.05,0.6,G1,derived through ESRS at module level
+Voluntary standard (VSME),GRI Standards,0.795,0.938,0.652,ESRS 2 S1 G1 E1 S2 S3 E5 E3 E2 E4,derived through ESRS at module level
+Voluntary standard (VSME),IFRS S1 / S2 (ISSB),0.725,0.45,1,ESRS 2 E1,derived through ESRS at module level
+Voluntary standard (VSME),TCFD (legacy),0.662,0.325,1,ESRS 2 E1,derived through ESRS at module level
+Voluntary standard (VSME),TNFD,0.317,0.217,0.417,ESRS 2 E4 E3 E2 E5,derived through ESRS at module level
+Voluntary standard (VSME),OECD Guidelines,0.633,0.595,0.67,ESRS 2 G1 S1 S2 S3 E1 E2 E3 E4 E5,derived through ESRS at module level
+Voluntary standard (VSME),CDP questionnaire,0.707,0.629,0.786,ESRS 2 E1 E3 E4 S2 E5 E2 G1,derived through ESRS at module level
+Voluntary standard (VSME),SBTi Net-Zero Standard requirements,0.488,0.175,0.8,E1,derived through ESRS at module level
+EU Taxonomy obligations,SFDR obligations,0.762,0.7,0.825,ESRS 2 G1 E1 E2 E3 E4 E5 S1 S2,derived through ESRS at module level
+EU Taxonomy obligations,CBAM obligations,0.29,0.18,0.4,E1,derived through ESRS at module level
+EU Taxonomy obligations,EUDR obligations,0.26,0.247,0.273,E4 ESRS 2,derived through ESRS at module level
+EU Taxonomy obligations,Battery Regulation obligations,0.302,0.31,0.293,E1 E5 S2 G1 ESRS 2,derived through ESRS at module level
+EU Taxonomy obligations,REACH obligations,0.137,0.08,0.193,E2,derived through ESRS at module level
+EU Taxonomy obligations,PPWR obligations,0.111,0.08,0.143,E5,derived through ESRS at module level
+EU Taxonomy obligations,IEPR reporting duties,0.08,0.08,0.08,E2,derived through ESRS at module level
+EU Taxonomy obligations,CRR Pillar 3 ESG disclosures,0.532,0.48,0.583,ESRS 2 E1,derived through ESRS at module level
+EU Taxonomy obligations,Benchmark Regulation ESG and climate duties,0.576,0.466,0.686,ESRS 2 E1 S1 S2 G1,derived through ESRS at module level
+EU Taxonomy obligations,European Climate Law provisions,0.277,0.18,0.375,E1,derived through ESRS at module level
+EU Taxonomy obligations,CSDDD due-diligence cycle,0.511,0.564,0.458,G1 ESRS 2 S2 E2 E4 S1,derived through ESRS at module level
+EU Taxonomy obligations,EED Art. 11 obligations,0.277,0.18,0.375,E1,derived through ESRS at module level
+EU Taxonomy obligations,EU ETS obligations,0.29,0.18,0.4,E1,derived through ESRS at module level
+EU Taxonomy obligations,IED obligations,0.197,0.16,0.233,E2 E3,derived through ESRS at module level
+EU Taxonomy obligations,Pay Transparency obligations,0.1,0.067,0.133,S1,derived through ESRS at module level
+EU Taxonomy obligations,Whistleblower Directive obligations,0.133,0.067,0.2,G1,derived through ESRS at module level
+EU Taxonomy obligations,GRI Standards,0.531,0.693,0.37,ESRS 2 S1 G1 E1 S2 E5 E3 E2 E4,derived through ESRS at module level
+EU Taxonomy obligations,IFRS S1 / S2 (ISSB),0.677,0.48,0.875,ESRS 2 E1,derived through ESRS at module level
+EU Taxonomy obligations,TCFD (legacy),0.565,0.38,0.75,ESRS 2 E1,derived through ESRS at module level
+EU Taxonomy obligations,TNFD,0.478,0.407,0.55,ESRS 2 E4 E3 E2 E5,derived through ESRS at module level
+EU Taxonomy obligations,OECD Guidelines,0.65,0.833,0.467,ESRS 2 G1 S1 S2 E1 E2 E3 E4 E5,derived through ESRS at module level
+EU Taxonomy obligations,CDP questionnaire,0.526,0.593,0.46,ESRS 2 E1 E3 E4 S2 E5 E2 G1,derived through ESRS at module level
+EU Taxonomy obligations,SBTi Net-Zero Standard requirements,0.29,0.18,0.4,E1,derived through ESRS at module level
+SFDR obligations,CBAM obligations,0.263,0.125,0.4,E1,derived through ESRS at module level
+SFDR obligations,EUDR obligations,0.337,0.383,0.292,E4 S3 ESRS 2,derived through ESRS at module level
+SFDR obligations,Battery Regulation obligations,0.306,0.34,0.272,E1 E5 S2 S3 G1 ESRS 2,derived through ESRS at module level
+SFDR obligations,REACH obligations,0.074,0.025,0.122,E2,derived through ESRS at module level
+SFDR obligations,PPWR obligations,0.057,0.025,0.089,E5,derived through ESRS at module level
+SFDR obligations,IEPR reporting duties,0.038,0.025,0.05,E2,derived through ESRS at module level
+SFDR obligations,CRR Pillar 3 ESG disclosures,0.654,0.725,0.583,ESRS 2 E1,derived through ESRS at module level
+SFDR obligations,Benchmark Regulation ESG and climate duties,0.673,0.673,0.673,ESRS 2 E1 S1 S2 S3 G1,derived through ESRS at module level
+SFDR obligations,European Climate Law provisions,0.25,0.125,0.375,E1,derived through ESRS at module level
+SFDR obligations,CSDDD due-diligence cycle,0.648,0.8,0.495,G1 ESRS 2 S2 S3 E2 E4 S1,derived through ESRS at module level
+SFDR obligations,EED Art. 11 obligations,0.25,0.125,0.375,E1,derived through ESRS at module level
+SFDR obligations,EU ETS obligations,0.263,0.125,0.4,E1,derived through ESRS at module level
+SFDR obligations,IED obligations,0.098,0.05,0.146,E2 E3,derived through ESRS at module level
+SFDR obligations,Pay Transparency obligations,0.038,0.025,0.05,S1,derived through ESRS at module level
+SFDR obligations,Whistleblower Directive obligations,0.2,0.1,0.3,G1,derived through ESRS at module level
+SFDR obligations,GRI Standards,0.601,0.873,0.329,ESRS 2 S1 G1 E1 S2 S3 E5 E3 E2 E4,derived through ESRS at module level
+SFDR obligations,IFRS S1 / S2 (ISSB),0.8,0.725,0.875,ESRS 2 E1,derived through ESRS at module level
+SFDR obligations,TCFD (legacy),0.621,0.492,0.75,ESRS 2 E1,derived through ESRS at module level
+SFDR obligations,TNFD,0.423,0.408,0.438,ESRS 2 E4 E3 E2 E5,derived through ESRS at module level
+SFDR obligations,OECD Guidelines,0.65,0.825,0.475,ESRS 2 G1 S1 S2 S3 E1 E2 E3 E4 E5,derived through ESRS at module level
+SFDR obligations,CDP questionnaire,0.51,0.65,0.369,ESRS 2 E1 E3 E4 S2 E5 E2 G1,derived through ESRS at module level
+SFDR obligations,SBTi Net-Zero Standard requirements,0.263,0.125,0.4,E1,derived through ESRS at module level
+CBAM obligations,EUDR obligations,0,0,0,,derived through ESRS at module level
+CBAM obligations,Battery Regulation obligations,0.5,0.8,0.2,E1,derived through ESRS at module level
+CBAM obligations,REACH obligations,0,0,0,,derived through ESRS at module level
+CBAM obligations,PPWR obligations,0,0,0,,derived through ESRS at module level
+CBAM obligations,IEPR reporting duties,0,0,0,,derived through ESRS at module level
+CBAM obligations,CRR Pillar 3 ESG disclosures,0.692,0.8,0.583,E1,derived through ESRS at module level
+CBAM obligations,Benchmark Regulation ESG and climate duties,0.614,0.8,0.429,E1,derived through ESRS at module level
+CBAM obligations,European Climate Law provisions,0.775,0.8,0.75,E1,derived through ESRS at module level
+CBAM obligations,CSDDD due-diligence cycle,0,0,0,,derived through ESRS at module level
+CBAM obligations,EED Art. 11 obligations,0.775,0.8,0.75,E1,derived through ESRS at module level
+CBAM obligations,EU ETS obligations,0.8,0.8,0.8,E1,derived through ESRS at module level
+CBAM obligations,IED obligations,0,0,0,,derived through ESRS at module level
+CBAM obligations,Pay Transparency obligations,0,0,0,,derived through ESRS at module level
+CBAM obligations,Whistleblower Directive obligations,0,0,0,,derived through ESRS at module level
+CBAM obligations,GRI Standards,0.432,0.8,0.065,E1,derived through ESRS at module level
+CBAM obligations,IFRS S1 / S2 (ISSB),0.588,0.8,0.375,E1,derived through ESRS at module level
+CBAM obligations,TCFD (legacy),0.775,0.8,0.75,E1,derived through ESRS at module level
+CBAM obligations,TNFD,0,0,0,,derived through ESRS at module level
+CBAM obligations,OECD Guidelines,0.09,0.16,0.02,E1,derived through ESRS at module level
+CBAM obligations,CDP questionnaire,0.471,0.8,0.143,E1,derived through ESRS at module level
+CBAM obligations,SBTi Net-Zero Standard requirements,0.8,0.8,0.8,E1,derived through ESRS at module level
+EUDR obligations,Battery Regulation obligations,0.14,0.2,0.08,S3 ESRS 2,derived through ESRS at module level
+EUDR obligations,REACH obligations,0,0,0,,derived through ESRS at module level
+EUDR obligations,PPWR obligations,0,0,0,,derived through ESRS at module level
+EUDR obligations,IEPR reporting duties,0,0,0,,derived through ESRS at module level
+EUDR obligations,CRR Pillar 3 ESG disclosures,0.153,0.167,0.139,ESRS 2,derived through ESRS at module level
+EUDR obligations,Benchmark Regulation ESG and climate duties,0.233,0.217,0.25,ESRS 2 S3,derived through ESRS at module level
+EUDR obligations,European Climate Law provisions,0,0,0,,derived through ESRS at module level
+EUDR obligations,CSDDD due-diligence cycle,0.37,0.43,0.309,ESRS 2 S3 E4,derived through ESRS at module level
+EUDR obligations,EED Art. 11 obligations,0,0,0,,derived through ESRS at module level
+EUDR obligations,EU ETS obligations,0,0,0,,derived through ESRS at module level
+EUDR obligations,IED obligations,0,0,0,,derived through ESRS at module level
+EUDR obligations,Pay Transparency obligations,0,0,0,,derived through ESRS at module level
+EUDR obligations,Whistleblower Directive obligations,0,0,0,,derived through ESRS at module level
+EUDR obligations,GRI Standards,0.407,0.633,0.18,ESRS 2 S3 E4,derived through ESRS at module level
+EUDR obligations,IFRS S1 / S2 (ISSB),0.25,0.167,0.333,ESRS 2,derived through ESRS at module level
+EUDR obligations,TCFD (legacy),0.142,0.117,0.167,ESRS 2,derived through ESRS at module level
+EUDR obligations,TNFD,0.617,0.567,0.667,ESRS 2 E4,derived through ESRS at module level
+EUDR obligations,OECD Guidelines,0.217,0.307,0.128,ESRS 2 S3 E4,derived through ESRS at module level
+EUDR obligations,CDP questionnaire,0.426,0.567,0.286,ESRS 2 E4,derived through ESRS at module level
+EUDR obligations,SBTi Net-Zero Standard requirements,0,0,0,,derived through ESRS at module level
+Battery Regulation obligations,REACH obligations,0.067,0.067,0.067,S4,derived through ESRS at module level
+Battery Regulation obligations,PPWR obligations,0.643,0.5,0.786,E5 S4,derived through ESRS at module level
+Battery Regulation obligations,IEPR reporting duties,0,0,0,,derived through ESRS at module level
+Battery Regulation obligations,CRR Pillar 3 ESG disclosures,0.438,0.25,0.625,ESRS 2 E1,derived through ESRS at module level
+Battery Regulation obligations,Benchmark Regulation ESG and climate duties,0.477,0.339,0.614,ESRS 2 E1 S2 S3 S4 G1,derived through ESRS at module level
+Battery Regulation obligations,European Climate Law provisions,0.475,0.2,0.75,E1,derived through ESRS at module level
+Battery Regulation obligations,CSDDD due-diligence cycle,0.273,0.12,0.426,G1 ESRS 2 S2 S3,derived through ESRS at module level
+Battery Regulation obligations,EED Art. 11 obligations,0.475,0.2,0.75,E1,derived through ESRS at module level
+Battery Regulation obligations,EU ETS obligations,0.5,0.2,0.8,E1,derived through ESRS at module level
+Battery Regulation obligations,IED obligations,0,0,0,,derived through ESRS at module level
+Battery Regulation obligations,Pay Transparency obligations,0,0,0,,derived through ESRS at module level
+Battery Regulation obligations,Whistleblower Directive obligations,0.2,0.15,0.25,S4 G1,derived through ESRS at module level
+Battery Regulation obligations,GRI Standards,0.564,0.814,0.314,ESRS 2 G1 E1 S2 S3 S4 E5,derived through ESRS at module level
+Battery Regulation obligations,IFRS S1 / S2 (ISSB),0.375,0.25,0.5,ESRS 2 E1,derived through ESRS at module level
+Battery Regulation obligations,TCFD (legacy),0.495,0.24,0.75,ESRS 2 E1,derived through ESRS at module level
+Battery Regulation obligations,TNFD,0.203,0.223,0.183,ESRS 2 E5,derived through ESRS at module level
+Battery Regulation obligations,OECD Guidelines,0.3,0.32,0.28,ESRS 2 G1 S2 S3 E1 E5 S4,derived through ESRS at module level
+Battery Regulation obligations,CDP questionnaire,0.458,0.567,0.35,ESRS 2 E1 S2 E5 G1,derived through ESRS at module level
+Battery Regulation obligations,SBTi Net-Zero Standard requirements,0.5,0.2,0.8,E1,derived through ESRS at module level
+REACH obligations,PPWR obligations,0.086,0.1,0.071,S4,derived through ESRS at module level
+REACH obligations,IEPR reporting duties,0.65,0.9,0.4,E2,derived through ESRS at module level
+REACH obligations,CRR Pillar 3 ESG disclosures,0,0,0,,derived through ESRS at module level
+REACH obligations,Benchmark Regulation ESG and climate duties,0.025,0.025,0.025,S4,derived through ESRS at module level
+REACH obligations,European Climate Law provisions,0,0,0,,derived through ESRS at module level
+REACH obligations,CSDDD due-diligence cycle,0.134,0.24,0.028,E2,derived through ESRS at module level
+REACH obligations,EED Art. 11 obligations,0,0,0,,derived through ESRS at module level
+REACH obligations,EU ETS obligations,0,0,0,,derived through ESRS at module level
+REACH obligations,IED obligations,0.658,0.9,0.417,E2,derived through ESRS at module level
+REACH obligations,Pay Transparency obligations,0,0,0,,derived through ESRS at module level
+REACH obligations,Whistleblower Directive obligations,0.1,0.1,0.1,S4,derived through ESRS at module level
+REACH obligations,GRI Standards,0.293,0.5,0.086,S4 E2,derived through ESRS at module level
+REACH obligations,IFRS S1 / S2 (ISSB),0,0,0,,derived through ESRS at module level
+REACH obligations,TCFD (legacy),0,0,0,,derived through ESRS at module level
+REACH obligations,TNFD,0.2,0.317,0.083,E2,derived through ESRS at module level
+REACH obligations,OECD Guidelines,0.165,0.26,0.07,E2 S4,derived through ESRS at module level
+REACH obligations,CDP questionnaire,0.269,0.467,0.071,E2,derived through ESRS at module level
+REACH obligations,SBTi Net-Zero Standard requirements,0,0,0,,derived through ESRS at module level
+PPWR obligations,IEPR reporting duties,0,0,0,,derived through ESRS at module level
+PPWR obligations,CRR Pillar 3 ESG disclosures,0,0,0,,derived through ESRS at module level
+PPWR obligations,Benchmark Regulation ESG and climate duties,0.024,0.02,0.029,S4,derived through ESRS at module level
+PPWR obligations,European Climate Law provisions,0,0,0,,derived through ESRS at module level
+PPWR obligations,CSDDD due-diligence cycle,0,0,0,,derived through ESRS at module level
+PPWR obligations,EED Art. 11 obligations,0,0,0,,derived through ESRS at module level
+PPWR obligations,EU ETS obligations,0,0,0,,derived through ESRS at module level
+PPWR obligations,IED obligations,0,0,0,,derived through ESRS at module level
+PPWR obligations,Pay Transparency obligations,0,0,0,,derived through ESRS at module level
+PPWR obligations,Whistleblower Directive obligations,0.171,0.143,0.2,S4,derived through ESRS at module level
+PPWR obligations,GRI Standards,0.503,0.857,0.148,S4 E5,derived through ESRS at module level
+PPWR obligations,IFRS S1 / S2 (ISSB),0,0,0,,derived through ESRS at module level
+PPWR obligations,TCFD (legacy),0,0,0,,derived through ESRS at module level
+PPWR obligations,TNFD,0.161,0.238,0.083,E5,derived through ESRS at module level
+PPWR obligations,OECD Guidelines,0.203,0.286,0.12,E5 S4,derived through ESRS at module level
+PPWR obligations,CDP questionnaire,0.214,0.357,0.071,E5,derived through ESRS at module level
+PPWR obligations,SBTi Net-Zero Standard requirements,0,0,0,,derived through ESRS at module level
+IEPR reporting duties,CRR Pillar 3 ESG disclosures,0,0,0,,derived through ESRS at module level
+IEPR reporting duties,Benchmark Regulation ESG and climate duties,0,0,0,,derived through ESRS at module level
+IEPR reporting duties,European Climate Law provisions,0,0,0,,derived through ESRS at module level
+IEPR reporting duties,CSDDD due-diligence cycle,0.064,0.1,0.028,E2,derived through ESRS at module level
+IEPR reporting duties,EED Art. 11 obligations,0,0,0,,derived through ESRS at module level
+IEPR reporting duties,EU ETS obligations,0,0,0,,derived through ESRS at module level
+IEPR reporting duties,IED obligations,0.408,0.4,0.417,E2,derived through ESRS at module level
+IEPR reporting duties,Pay Transparency obligations,0,0,0,,derived through ESRS at module level
+IEPR reporting duties,Whistleblower Directive obligations,0,0,0,,derived through ESRS at module level
+IEPR reporting duties,GRI Standards,0.115,0.2,0.03,E2,derived through ESRS at module level
+IEPR reporting duties,IFRS S1 / S2 (ISSB),0,0,0,,derived through ESRS at module level
+IEPR reporting duties,TCFD (legacy),0,0,0,,derived through ESRS at module level
+IEPR reporting duties,TNFD,0.108,0.133,0.083,E2,derived through ESRS at module level
+IEPR reporting duties,OECD Guidelines,0.05,0.08,0.02,E2,derived through ESRS at module level
+IEPR reporting duties,CDP questionnaire,0.136,0.2,0.071,E2,derived through ESRS at module level
+IEPR reporting duties,SBTi Net-Zero Standard requirements,0,0,0,,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,Benchmark Regulation ESG and climate duties,0.804,0.75,0.857,ESRS 2 E1,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,European Climate Law provisions,0.667,0.583,0.75,E1,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,CSDDD due-diligence cycle,0.208,0.25,0.167,ESRS 2,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,EED Art. 11 obligations,0.667,0.583,0.75,E1,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,EU ETS obligations,0.692,0.583,0.8,E1,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,IED obligations,0,0,0,,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,Pay Transparency obligations,0,0,0,,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,Whistleblower Directive obligations,0,0,0,,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,GRI Standards,0.512,0.833,0.19,ESRS 2 E1,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,IFRS S1 / S2 (ISSB),0.917,0.833,1,ESRS 2 E1,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,TCFD (legacy),0.875,0.75,1,ESRS 2 E1,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,TNFD,0.194,0.139,0.25,ESRS 2,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,OECD Guidelines,0.26,0.35,0.17,ESRS 2 E1,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,CDP questionnaire,0.518,0.75,0.286,ESRS 2 E1,derived through ESRS at module level
+CRR Pillar 3 ESG disclosures,SBTi Net-Zero Standard requirements,0.692,0.583,0.8,E1,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,European Climate Law provisions,0.589,0.429,0.75,E1,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,CSDDD due-diligence cycle,0.464,0.514,0.414,G1 ESRS 2 S2 S3 S1,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,EED Art. 11 obligations,0.589,0.429,0.75,E1,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,EU ETS obligations,0.614,0.429,0.8,E1,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,IED obligations,0,0,0,,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,Pay Transparency obligations,0.043,0.029,0.057,S1,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,Whistleblower Directive obligations,0.071,0.029,0.114,S4 G1,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,GRI Standards,0.657,1,0.314,ESRS 2 S1 G1 E1 S2 S3 S4,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,IFRS S1 / S2 (ISSB),0.866,0.857,0.875,ESRS 2 E1,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,TCFD (legacy),0.704,0.657,0.75,ESRS 2 E1,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,TNFD,0.237,0.225,0.25,ESRS 2,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,OECD Guidelines,0.432,0.566,0.299,ESRS 2 G1 S1 S2 S3 E1 S4,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,CDP questionnaire,0.601,0.857,0.344,ESRS 2 E1 S2 G1,derived through ESRS at module level
+Benchmark Regulation ESG and climate duties,SBTi Net-Zero Standard requirements,0.614,0.429,0.8,E1,derived through ESRS at module level
+European Climate Law provisions,CSDDD due-diligence cycle,0,0,0,,derived through ESRS at module level
+European Climate Law provisions,EED Art. 11 obligations,0.75,0.75,0.75,E1,derived through ESRS at module level
+European Climate Law provisions,EU ETS obligations,0.775,0.75,0.8,E1,derived through ESRS at module level
+European Climate Law provisions,IED obligations,0,0,0,,derived through ESRS at module level
+European Climate Law provisions,Pay Transparency obligations,0,0,0,,derived through ESRS at module level
+European Climate Law provisions,Whistleblower Directive obligations,0,0,0,,derived through ESRS at module level
+European Climate Law provisions,GRI Standards,0.407,0.75,0.065,E1,derived through ESRS at module level
+European Climate Law provisions,IFRS S1 / S2 (ISSB),0.563,0.75,0.375,E1,derived through ESRS at module level
+European Climate Law provisions,TCFD (legacy),0.75,0.75,0.75,E1,derived through ESRS at module level
+European Climate Law provisions,TNFD,0,0,0,,derived through ESRS at module level
+European Climate Law provisions,OECD Guidelines,0.085,0.15,0.02,E1,derived through ESRS at module level
+European Climate Law provisions,CDP questionnaire,0.446,0.75,0.143,E1,derived through ESRS at module level
+European Climate Law provisions,SBTi Net-Zero Standard requirements,0.775,0.75,0.8,E1,derived through ESRS at module level
+CSDDD due-diligence cycle,EED Art. 11 obligations,0,0,0,,derived through ESRS at module level
+CSDDD due-diligence cycle,EU ETS obligations,0,0,0,,derived through ESRS at module level
+CSDDD due-diligence cycle,IED obligations,0.085,0.028,0.142,E2,derived through ESRS at module level
+CSDDD due-diligence cycle,Pay Transparency obligations,0.099,0.065,0.133,S1,derived through ESRS at module level
+CSDDD due-diligence cycle,Whistleblower Directive obligations,0.397,0.194,0.6,G1,derived through ESRS at module level
+CSDDD due-diligence cycle,GRI Standards,0.573,0.687,0.459,ESRS 2 S1 G1 S2 S3 E2 E4,derived through ESRS at module level
+CSDDD due-diligence cycle,IFRS S1 / S2 (ISSB),0.396,0.167,0.625,ESRS 2,derived through ESRS at module level
+CSDDD due-diligence cycle,TCFD (legacy),0.171,0.093,0.25,ESRS 2,derived through ESRS at module level
+CSDDD due-diligence cycle,TNFD,0.264,0.137,0.392,ESRS 2 E4 E2,derived through ESRS at module level
+CSDDD due-diligence cycle,OECD Guidelines,0.745,0.794,0.695,ESRS 2 G1 S1 S2 S3 E2 E4,derived through ESRS at module level
+CSDDD due-diligence cycle,CDP questionnaire,0.411,0.472,0.35,ESRS 2 E4 S2 E2 G1,derived through ESRS at module level
+CSDDD due-diligence cycle,SBTi Net-Zero Standard requirements,0,0,0,,derived through ESRS at module level
+EED Art. 11 obligations,EU ETS obligations,0.775,0.75,0.8,E1,derived through ESRS at module level
+EED Art. 11 obligations,IED obligations,0,0,0,,derived through ESRS at module level
+EED Art. 11 obligations,Pay Transparency obligations,0,0,0,,derived through ESRS at module level
+EED Art. 11 obligations,Whistleblower Directive obligations,0,0,0,,derived through ESRS at module level
+EED Art. 11 obligations,GRI Standards,0.407,0.75,0.065,E1,derived through ESRS at module level
+EED Art. 11 obligations,IFRS S1 / S2 (ISSB),0.563,0.75,0.375,E1,derived through ESRS at module level
+EED Art. 11 obligations,TCFD (legacy),0.75,0.75,0.75,E1,derived through ESRS at module level
+EED Art. 11 obligations,TNFD,0,0,0,,derived through ESRS at module level
+EED Art. 11 obligations,OECD Guidelines,0.085,0.15,0.02,E1,derived through ESRS at module level
+EED Art. 11 obligations,CDP questionnaire,0.446,0.75,0.143,E1,derived through ESRS at module level
+EED Art. 11 obligations,SBTi Net-Zero Standard requirements,0.775,0.75,0.8,E1,derived through ESRS at module level
+EU ETS obligations,IED obligations,0,0,0,,derived through ESRS at module level
+EU ETS obligations,Pay Transparency obligations,0,0,0,,derived through ESRS at module level
+EU ETS obligations,Whistleblower Directive obligations,0,0,0,,derived through ESRS at module level
+EU ETS obligations,GRI Standards,0.432,0.8,0.065,E1,derived through ESRS at module level
+EU ETS obligations,IFRS S1 / S2 (ISSB),0.588,0.8,0.375,E1,derived through ESRS at module level
+EU ETS obligations,TCFD (legacy),0.775,0.8,0.75,E1,derived through ESRS at module level
+EU ETS obligations,TNFD,0,0,0,,derived through ESRS at module level
+EU ETS obligations,OECD Guidelines,0.09,0.16,0.02,E1,derived through ESRS at module level
+EU ETS obligations,CDP questionnaire,0.471,0.8,0.143,E1,derived through ESRS at module level
+EU ETS obligations,SBTi Net-Zero Standard requirements,0.8,0.8,0.8,E1,derived through ESRS at module level
+IED obligations,Pay Transparency obligations,0,0,0,,derived through ESRS at module level
+IED obligations,Whistleblower Directive obligations,0,0,0,,derived through ESRS at module level
+IED obligations,GRI Standards,0.314,0.583,0.045,E3 E2,derived through ESRS at module level
+IED obligations,IFRS S1 / S2 (ISSB),0,0,0,,derived through ESRS at module level
+IED obligations,TCFD (legacy),0,0,0,,derived through ESRS at module level
+IED obligations,TNFD,0.309,0.389,0.229,E3 E2,derived through ESRS at module level
+IED obligations,OECD Guidelines,0.137,0.233,0.04,E2 E3,derived through ESRS at module level
+IED obligations,CDP questionnaire,0.238,0.333,0.143,E3 E2,derived through ESRS at module level
+IED obligations,SBTi Net-Zero Standard requirements,0,0,0,,derived through ESRS at module level
+Pay Transparency obligations,Whistleblower Directive obligations,0,0,0,,derived through ESRS at module level
+Pay Transparency obligations,GRI Standards,0.312,0.4,0.224,S1,derived through ESRS at module level
+Pay Transparency obligations,IFRS S1 / S2 (ISSB),0,0,0,,derived through ESRS at module level
+Pay Transparency obligations,TCFD (legacy),0,0,0,,derived through ESRS at module level
+Pay Transparency obligations,TNFD,0,0,0,,derived through ESRS at module level
+Pay Transparency obligations,OECD Guidelines,0.142,0.2,0.083,S1,derived through ESRS at module level
+Pay Transparency obligations,CDP questionnaire,0,0,0,,derived through ESRS at module level
+Pay Transparency obligations,SBTi Net-Zero Standard requirements,0,0,0,,derived through ESRS at module level
+Whistleblower Directive obligations,GRI Standards,0.504,0.8,0.209,G1 S4,derived through ESRS at module level
+Whistleblower Directive obligations,IFRS S1 / S2 (ISSB),0,0,0,,derived through ESRS at module level
+Whistleblower Directive obligations,TCFD (legacy),0,0,0,,derived through ESRS at module level
+Whistleblower Directive obligations,TNFD,0,0,0,,derived through ESRS at module level
+Whistleblower Directive obligations,OECD Guidelines,0.625,0.8,0.45,G1 S4,derived through ESRS at module level
+Whistleblower Directive obligations,CDP questionnaire,0.186,0.3,0.071,G1,derived through ESRS at module level
+Whistleblower Directive obligations,SBTi Net-Zero Standard requirements,0,0,0,,derived through ESRS at module level
+GRI Standards,IFRS S1 / S2 (ISSB),0.595,0.19,1,ESRS 2 E1,derived through ESRS at module level
+GRI Standards,TCFD (legacy),0.575,0.15,1,ESRS 2 E1,derived through ESRS at module level
+GRI Standards,TNFD,0.316,0.133,0.5,ESRS 2 E4 E3 E2 E5,derived through ESRS at module level
+GRI Standards,OECD Guidelines,0.717,0.619,0.815,ESRS 2 G1 S1 S2 S3 E1 E2 E3 E4 E5 S4,derived through ESRS at module level
+GRI Standards,CDP questionnaire,0.519,0.323,0.714,ESRS 2 E1 E3 E4 S2 E5 E2 G1,derived through ESRS at module level
+GRI Standards,SBTi Net-Zero Standard requirements,0.432,0.065,0.8,E1,derived through ESRS at module level
+IFRS S1 / S2 (ISSB),TCFD (legacy),0.875,0.75,1,ESRS 2 E1,derived through ESRS at module level
+IFRS S1 / S2 (ISSB),TNFD,0.292,0.333,0.25,ESRS 2,derived through ESRS at module level
+IFRS S1 / S2 (ISSB),OECD Guidelines,0.422,0.675,0.17,ESRS 2 E1,derived through ESRS at module level
+IFRS S1 / S2 (ISSB),CDP questionnaire,0.58,0.875,0.286,ESRS 2 E1,derived through ESRS at module level
+IFRS S1 / S2 (ISSB),SBTi Net-Zero Standard requirements,0.588,0.375,0.8,E1,derived through ESRS at module level
+TCFD (legacy),TNFD,0.167,0.167,0.167,ESRS 2,derived through ESRS at module level
+TCFD (legacy),OECD Guidelines,0.227,0.35,0.103,ESRS 2 E1,derived through ESRS at module level
+TCFD (legacy),CDP questionnaire,0.482,0.75,0.214,ESRS 2 E1,derived through ESRS at module level
+TCFD (legacy),SBTi Net-Zero Standard requirements,0.775,0.75,0.8,E1,derived through ESRS at module level
+TNFD,OECD Guidelines,0.347,0.55,0.143,ESRS 2 E2 E3 E4 E5,derived through ESRS at module level
+TNFD,CDP questionnaire,0.345,0.417,0.274,ESRS 2 E3 E4 E5 E2,derived through ESRS at module level
+TNFD,SBTi Net-Zero Standard requirements,0,0,0,,derived through ESRS at module level
+OECD Guidelines,CDP questionnaire,0.402,0.398,0.405,ESRS 2 E1 E3 E4 S2 E5 E2 G1,derived through ESRS at module level
+OECD Guidelines,SBTi Net-Zero Standard requirements,0.09,0.02,0.16,E1,derived through ESRS at module level
+CDP questionnaire,SBTi Net-Zero Standard requirements,0.471,0.143,0.8,E1,derived through ESRS at module level
